@@ -50,7 +50,7 @@ function Header() {
 
             {/* Logo */}
             <Link to="/" className="brand">
-                <img src="/logo-mark.svg" alt="" className="brand-icon" />
+                <img src={`${import.meta.env.BASE_URL}logo-mark.svg`} alt="AureonFT" />
                 <span className="brand-aureon">Aureon</span>
                 <span className="brand-ft">FT</span>
             </Link>
@@ -170,7 +170,7 @@ function Header() {
 
                 {/* Logo */}
                 <Link to="/" className="header-logo" aria-label="AureonFT home">
-                    <img src="/logo-mark.svg" alt="AureonFT logo" />
+                    <img src={`${import.meta.env.BASE_URL}logo-mark.svg`} alt="AureonFT" />
                 </Link>
 
             </div>
