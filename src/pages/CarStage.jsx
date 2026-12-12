@@ -3,7 +3,7 @@ import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useGLTF, Environment, Lightformer, ContactShadows, MeshReflectorMaterial } from "@react-three/drei";
 import * as THREE from "three";
 
-const MODEL_URL = "/models/car-web.glb"; 
+const MODEL_URL = `${import.meta.env.BASE_URL}models/car-web.glb`;
 const BG = "#111111";                    
 const REST_YAW = -0.5;                   
 const DRIVE_SECONDS = 3;
