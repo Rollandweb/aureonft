@@ -50,7 +50,7 @@ function Header() {
 
             {/* Logo */}
             <Link to="/" className="brand">
-                <img src={`${import.meta.env.BASE_URL}logo-mark.svg`} alt="AureonFT" />
+                <img src="/logo-mark.svg" alt="" className="brand-icon" />
                 <span className="brand-aureon">Aureon</span>
                 <span className="brand-ft">FT</span>
             </Link>
