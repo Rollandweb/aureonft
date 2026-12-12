@@ -1,0 +1,23 @@
+.page {
+    min-height: calc(100vh - 82px);
+    padding: 100px 7%;
+    background: #111111;
+    color: #ffffff;
+}
+
+.page h1 {
+    margin: 0 0 20px;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.page h1 span {
+    color: #087cff;
+}
+
+.page p {
+    max-width: 650px;
+    color: #718096;
+    font-size: 17px;
+    line-height: 1.6;
+}

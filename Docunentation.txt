@@ -1,0 +1,92 @@
+STACK
+
+FRONTEND
+React
+   ↓
+API REQUESTS
+   ↓
+BACKEND
+Node.js + Express
+   ↓
+DATABASE
+MongoDB
+
+
+ARCHITECTURE
+
+MongoDB
+   │
+   │ car data
+   ↓
+Node/Express
+   │
+   │ JSON
+   ↓
+React
+   │
+   │ image path
+   ↓
+cars folder
+   │
+   ↓
+toyota-camry.jpg
+npm init -y
+npm install express mongoose dotenv
+npm install mongodb
+mongodb+srv://AureonFT-admin:<db_password.net/?appName=AureonFT
+node server.js
+
+
+So I'd do this in this order:
+
+1. Populate the database with the full fleet
+↓
+2. Set up the backend /public/cars image folder
+↓
+3. Put the actual car images there
+↓
+4. Make all the images appear in React
+↓
+5. Add individual car detail pages
+↓
+6. Add the "Rent Now" functionality
+↓
+7. Build admin authentication/dashboard so you can manage cars without touching MongoDB Atlas.
+
+And eventually your architecture becomes:
+
+Let's aim for around 10–12 cars:
+
+Sedan
+
+Mercedes-Benz S-Class
+BMW 7 Series
+
+SUV
+
+Lamborghini Urus ✅
+Range Rover Autobiography
+Porsche Cayenne
+
+Coupe
+
+Chevrolet Corvette Stingray C2 ✅
+Mercedes-AMG GT
+
+Hatchback
+
+Volkswagen Golf GTI
+
+Luxury
+
+Bentley Continental GT
+Rolls-Royce Ghost
+
+Electric
+
+Tesla Model S
+Porsche Taycan
+
+Hybrid
+
+BMW XM
